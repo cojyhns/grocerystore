@@ -1,16 +1,7 @@
-# grocerystore
+![Uploading Simulator Screenshot - iPhone 16 - 2025-11-23 at 23.01.27.png…]()
 
-A new Flutter project.
+<img width="450" height="1000" alt="Simulator Screenshot - iPhone 16 - 2025-11-23 at 23 01 35" src="https://github.com/user-attachments/assets/7e281ac6-0cd2-430c-b846-d25fc7c685a3" />
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+<img width="450" height="1000" alt="Simulator Screenshot - iPhone 16 - 2025-11-23 at 23 01 43" src="https://github.com/user-attachments/assets/d540982c-0e92-41b6-90c5-5adb6cce5d08" />
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
